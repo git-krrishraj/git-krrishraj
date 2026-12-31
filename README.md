@@ -1,8 +1,8 @@
 <div align="center">
 
-# Krrish Raj
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&color=A78BFA&center=true&vCenter=true&width=600&height=70&repeat=false&lines=Krrish+Raj" alt="Krrish Raj" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+(MERN);Competitive+Programmer+(C%2B%2B)" alt="Full-Stack Developer (MERN) and Competitive Programmer (C++)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Developer+(MERN);Competitive+Programmer+(C%2B%2B)" alt="Full-Stack Developer (MERN) and Competitive Programmer (C++)" />
 
 Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical rigor with scalable full-stack software engineering.
 
@@ -17,7 +17,7 @@ Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical
 
 ---
 
-## About
+<h2><img src="https://img.shields.io/badge/About-8B5CF6?style=for-the-badge" height="36" alt="About" /></h2>
 
 - **Building:** Full-stack web applications with the MERN stack, including JWT/cookie authentication, real-time feeds and clean REST APIs.
 - **Problem solving:** Competitive programming in C++, with a focus on trees, graphs, dynamic programming, mathematics and number theory.
@@ -26,7 +26,7 @@ Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical
 
 ---
 
-## Tech Stack
+<h2><img src="https://img.shields.io/badge/Tech_Stack-0EA5E9?style=for-the-badge" height="36" alt="Tech Stack" /></h2>
 
 **Languages and Markup**
 
@@ -54,7 +54,7 @@ Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical
 
 ---
 
-## Featured Projects
+<h2><img src="https://img.shields.io/badge/Featured_Projects-EC4899?style=for-the-badge" height="36" alt="Featured Projects" /></h2>
 
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
@@ -63,11 +63,11 @@ Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical
 
 ---
 
-## GitHub Activity
+<h2><img src="https://img.shields.io/badge/GitHub_Activity-10B981?style=for-the-badge" height="36" alt="GitHub Activity" /></h2>
 
 <div align="center">
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=git-krrishraj&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=git-krrishraj&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=90&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=A78BFA&height=90&section=footer" width="100%" alt="" />
