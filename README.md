@@ -2,7 +2,7 @@
 
 # Krrish Raj
 
-**Full-Stack Developer (MERN) · Competitive Programmer (C++)**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1500&color=38BDF8&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+(MERN);Competitive+Programmer+(C%2B%2B)" alt="Full-Stack Developer (MERN) and Competitive Programmer (C++)" />
 
 Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical rigor with scalable full-stack software engineering.
 
@@ -69,3 +69,5 @@ Electrical Engineering undergraduate at **NIT Jamshedpur**, combining analytical
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=git-krrishraj&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=git-krrishraj&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=38BDF8&height=90&section=footer" width="100%" alt="" />
